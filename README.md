@@ -3,11 +3,11 @@
 > **First time here?** Read [GETTING_STARTED.md](GETTING_STARTED.md), then fill in every section below and delete this line.
 
 ## Members
-| Name | ULID | GitHub username |
-|------|------|-----------------|
-|      |      |                 |
-|      |      |                 |
-|      |      |                 |
+| Name             | ULID        | GitHub username |
+|------------------|-------------|-----------------|
+| Timmy Seriki     | aseriki     | Timmys6770      |
+| Solomon Oduma    | seoduma     |                 |
+| Josh Adekoya     | jdadeko     |                 |
 
 ## Project Summary
 _What does your project do? 2–3 sentences._
