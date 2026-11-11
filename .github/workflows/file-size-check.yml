@@ -1,0 +1,28 @@
+name: File size check (25 MB limit)
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check-size:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fail if any file is larger than 25 MB
+        run: |
+          LIMIT_MB=25
+          big=$(find . -path ./.git -prune -o -type f -size +${LIMIT_MB}M -print)
+
+          if [ -n "$big" ]; then
+            echo "These files are larger than ${LIMIT_MB} MB:"
+            while IFS= read -r f; do
+              size=$(du -h "$f" | cut -f1)
+              echo "::error file=${f#./}::${f#./} is ${size} (limit ${LIMIT_MB} MB). Compress images, remove embedded videos, or export slides to PDF."
+            done <<< "$big"
+            exit 1
+          fi
+
+          echo "All files are under ${LIMIT_MB} MB."

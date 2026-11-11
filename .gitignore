@@ -1,0 +1,101 @@
+# =========================================================
+# IT 359 Class Projects - .gitignore
+# NOTE: .gitignore cannot filter by file size. The 25 MB limit
+# is enforced by .github/workflows/file-size-check.yml
+# =========================================================
+
+# ---------- OS junk ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ---------- Office / PowerPoint temp & lock files ----------
+~$*
+*.tmp
+*.bak
+
+# ---------- Video & audio (export slides without embedded media) ----------
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.wav
+*.mp3
+
+# ---------- Virtual machines & disk images ----------
+*.ova
+*.ovf
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.qcow2
+*.iso
+*.img
+
+# ---------- Archives (upload the actual files instead) ----------
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# ---------- Large captures & dumps ----------
+# Uncomment *.pcap lines if packet captures should never be committed
+# *.pcap
+# *.pcapng
+*.dmp
+*.mem
+core
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---------- Node / JavaScript ----------
+node_modules/
+dist/
+build/
+
+# ---------- Java / C / C++ build output ----------
+*.class
+*.jar
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+bin/
+obj/
+out/
+
+# ---------- Secrets - NEVER commit these ----------
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*.json
+
+# ---------- Logs ----------
+*.log
+logs/
+
+# ---------- Editors / IDEs ----------
+.vscode/
+.idea/
+*.swp
