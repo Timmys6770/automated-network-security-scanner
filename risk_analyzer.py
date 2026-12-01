@@ -1,5 +1,6 @@
 
 import argparse
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from network_inventory import read_snapshot
 
@@ -43,8 +44,12 @@ def analyze_risks(services):
         ip, protocol, port = key
         service = services[key]
 
-        if protocol == "tcp" and port in RISK_RULES:
+        if service.lower() == "http":
+            risk, concern, recommendation = RISK_RULES[80]
+
+        elif protocol == "tcp" and port in RISK_RULES:
             risk, concern, recommendation = RISK_RULES[port]
+
         else:
             risk = "Unknown"
             concern = "Service requires manual investigation."
@@ -126,7 +131,8 @@ def main():
         services = read_snapshot(args.input)
         findings = analyze_risks(services)
         write_report(findings, args.output)
-    except (OSError, ValueError, KeyError) as error:
+
+    except (OSError, ET.ParseError, ValueError, KeyError) as error:
         parser.exit(1, f"Error: {error}\n")
 
 
