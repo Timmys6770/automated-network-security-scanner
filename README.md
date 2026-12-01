@@ -181,8 +181,8 @@ was maintained.
 
 | Member | Contributions |
 |---|---|
-| Timmy Seriki | Confirm individual contributions before submission. |
-| Solomon Oduma | Confirm individual contributions before submission. |
+| Timmy Seriki | Network Inventory Developer | Developed the original network inventory comparison tool, automated folder watcher, sample XML files, and initial presentation slides. |
+| Solomon Oduma | Documentation and Presentation Lead | Responsible for final report preparation, presentation slides, and explaining project methodology and results. |
 | Josh Adekoya | Risk analysis program, integrated assessment program, automated scan collector, VM setup, network scanning, Windows security assessment, SMB remediation, live network change testing, and technical documentation. |
 
 ## Conclusion
@@ -198,11 +198,3 @@ reports using simulated and actual network scan results.
 The project also demonstrated the importance of combining
 automated security tools with manual verification and
 remediation.
-
-## Rules
-
-- This repository is private.
-- No files over 25 MB.
-- Never commit passwords, API keys, tokens, or VM images.
-- Only perform security testing within authorized environments.
-- Follow the instructor's file naming and submission requirements.
