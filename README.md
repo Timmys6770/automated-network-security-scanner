@@ -1,14 +1,3 @@
-
-# Group 4 - Automated Network Scanner and Security Assessment
-
-## Members
-
-| Name | ULID | GitHub Username |
-|---|---|---|
-| Timmy Seriki | aseriki | Timmys6770 |
-| Solomon Oduma | seoduma | TBD |
-| Josh Adekoya | jdadeko | xow9 |
-
 ## Project Summary
 
 The purpose of this project is to develop an automated network
@@ -16,7 +5,7 @@ security assessment tool that identifies open network services,
 detects changes between network scans, and provides security
 recommendations.
 
-Our project uses Python and Nmap to process network scan results,
+The project uses Python and Nmap to process network scan results,
 identify potential security risks, and automatically generate
 reports. We also conducted security testing using Kali Linux
 and Windows 11 virtual machines.
@@ -59,7 +48,6 @@ and Windows 11 virtual machines.
 | Folder | Purpose |
 |---|---|
 | code/ | Source code and scripts |
-| slides/ | Project presentation |
 | docs/ | Reports, screenshots, and documentation |
 | lab_scans/ | Local testing and scan evidence |
 | reports/ | Automatically generated reports |
@@ -177,13 +165,6 @@ was maintained.
 - Network change detection does not guarantee that an absent
   service has been permanently disabled.
 
-## Who Did What
-
-| Member | Contributions |
-|---|---|
-| Timmy Seriki | Network Inventory Developer | Developed the original network inventory comparison tool, automated folder watcher, sample XML files, and initial presentation slides. |
-| Solomon Oduma | Documentation and Presentation Lead | Responsible for final report preparation, presentation slides, and explaining project methodology and results. |
-| Josh Adekoya | Risk analysis program, integrated assessment program, automated scan collector, VM setup, network scanning, Windows security assessment, SMB remediation, live network change testing, and technical documentation. |
 
 ## Conclusion
 
